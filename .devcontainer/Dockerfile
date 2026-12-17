@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/python:1-3.12-bookworm
+FROM mcr.microsoft.com/devcontainers/python:3.15-bookworm
 
 # Lets the tests prove they are running inside this dev container.
 ENV IN_DEVCONTAINER=true
