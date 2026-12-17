@@ -33,7 +33,7 @@
 - [x] Create .devcontainer/Dockerfile
 - [x] Configure Python development environment
 - [x] Configure required dependencies
-- [ ] Build the container locally
+- [] Build the container locally
 - [ ] Start the container successfully
 - [ ] Execute tests inside the container
 - [ ] Verify reproducibility of the environment
@@ -62,9 +62,9 @@
 ## 6. Azure Pipelines Integration
 
 - [x] Create azure-pipelines.yml
-- [x] Configure Azure Pipelines environment
-- [ ] Integrate Dev Container build task
-- [ ] Execute tests inside the container
+- [] Configure Azure Pipelines environment
+- [] Integrate Dev Container build task
+- [] Execute tests inside the container
 - [ ] Configure registry authentication
 - [ ] Test pipeline execution
 - [ ] Document Azure Pipelines setup
@@ -103,6 +103,7 @@ Use this section to record significant changes.
 | Date | Component | Change | Status |
 |---|---|---|---|
 | 2026-12-17 | Repository | Created repository | Completed |
+
 
 ### Notes
 
