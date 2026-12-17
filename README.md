@@ -1,6 +1,6 @@
 # Dev Container CI Example
 
-[![CI](https://github.com/YOUR_USERNAME/devcontainer-ci-example/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/devcontainer-ci-example/actions/workflows/ci.yml)
+[![CI](https://github.com/ayush41/devcontainer-ci-example/actions/workflows/ci.yml/badge.svg)](https://github.com/ayush41/devcontainer-ci-example/actions/workflows/ci.yml)
 
 A practical example demonstrating how to integrate **Development Containers (Dev Containers)** into CI/CD pipelines using GitHub Actions and Azure Pipelines.
 
